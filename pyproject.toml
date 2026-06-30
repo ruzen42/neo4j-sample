@@ -1,0 +1,19 @@
+[project]
+name = "neo4j-sample"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "ruzen42",email = "malledeferlive@gmail.com"}
+]
+license = "MIT"
+requires-python = ">=3.13"
+dependencies = [
+    "neo4j (>=6.2.0,<7.0.0)",
+    "faker (>=40.23.0,<41.0.0)"
+]
+packages = [{include = "neo4j_sample"}]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
